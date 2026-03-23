@@ -1,0 +1,22 @@
+{
+  "title": "Linguage 控制面板",
+  "source": "來源語言",
+  "target": "目標語言",
+  "options": "選項設定",
+  "enable": "啟用翻譯",
+  "mention": "標記使用者",
+  "showTag": "顯示語言標籤",
+  "save": "儲存設定",
+  "status": "機器人狀態",
+  "online": "在線",
+  "Channel": "頻道",
+
+  "langName": {
+  "en": "英文",
+  "de": "德文",
+  "ja": "日文",
+  "fr": "法文",
+  "it": "義大利文",
+  "zh": "繁體中文"
+}
+}

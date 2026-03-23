@@ -1,0 +1,23 @@
+{
+  "title": "Linguage Control Panel",
+  "source": "Source Languages",
+  "target": "Target Language",
+  "options": "Options",
+  "enable": "Enable Translation",
+  "mention": "Mention User",
+  "showTag": "Show Language Tag",
+  "save": "Save Settings",
+  "status": "Bot Status",
+  "online": "Online",
+  "Channel": "Channel",
+
+  "langName": {
+  "en": "English",
+  "de": "German",
+  "ja": "Japanese",
+  "fr": "French",
+  "it": "Italian",
+  "zh": "Traditional Chinese"
+}
+
+}
